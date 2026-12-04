@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infra Runbook Assistant</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+
+    <!-- 1. FIXED TOP TITLE BAR -->
+    <header id="top-title-bar" class="top-title-bar hidden">
+        <div class="brand">
+            <span class="brand-bolt">⚡</span> Infra Runbook Assistant
+            <span style="font-size: 0.78rem; font-weight: 400; color: #B9A7E6; opacity: 0.85; margin-left: 10px;">
+                (Qwen 2.5:3B + nomic-embed-text Hybrid RAG)
+            </span>
+        </div>
+        <button id="new-chat-btn" class="new-chat-btn" title="Start a New Chat">
+            New Chat 🔄
+        </button>
+    </header>
+
+    <!-- 2. MAIN VIEWPORT -->
+    <main class="main-container">
+        <!-- HOME LANDING SCREEN -->
+        <section id="home-screen" class="home-screen">
+            <h1 class="home-title">Infra Runbook Assistant</h1>
+            <p style="margin-top: 8px; font-size: 0.95rem; color: #B9A7E6; opacity: 0.9;">
+                Powered by local <b>Qwen 2.5 (3B)</b> for step-by-step remediation generation and <b>nomic-embed-text + BM25</b> for hybrid runbook retrieval.
+            </p>
+        </section>
+
+        <!-- CHAT MESSAGES CONTAINER -->
+        <section id="chat-container" class="chat-container">
+            <!-- Initial Greeting Bubble -->
+            <div class="message-row assistant">
+                <div class="avatar agent-avatar">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 0 1 7 7h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1H2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a7 7 0 0 1 7-7h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 0 1 2-2M7.5 13A1.5 1.5 0 0 0 6 14.5 1.5 1.5 0 0 0 7.5 16 1.5 1.5 0 0 0 9 14.5 1.5 1.5 0 0 0 7.5 13m9 0a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5Z"/></svg>
+                </div>
+                <div class="bubble liquid-glass">
+                    <p>Hello there 👋. How can I help you</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 3. FLOATING LIQUID-GLASS BOTTOM BAR -->
+    <div class="bottom-bar-wrapper">
+        <form id="chat-form" class="floating-chat-bar liquid-glass">
+            <select id="team-select" class="team-select">
+                <option value="All Teams">All Teams</option>
+            </select>
+            <input
+                type="text"
+                id="user-input"
+                class="chat-input"
+                placeholder="Enter issue symptom, error code, or task (Press Enter to send)..."
+                autocomplete="off"
+                required
+            />
+        </form>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
