@@ -43,30 +43,28 @@ infra-runbook-assistant/
 │   ├── index.html
 │   ├── style.css
 │   └── app.js
-├── assets/images/               # Extracted inline diagrams from .docx runbooks
 └── Knowledge/                   # Source Runbooks organized by Team subfolder
     ├── Database/
     ├── Kubernetes/
     └── Middleware/
+```
+## 🚀 Prerequisites & Installation
 
-
-🚀 Prerequisites & Installation
-
-1. Install Ollama & Pull Required Models
+### 1. Install Ollama & Pull Required Models
 
 Download and install Ollama, ensure the service is running on port 11434, and pull the required models:
-
+```
 # Pull the 3B generative model for fast CPU/GPU inference
 ollama pull qwen2.5:3b
 
 # Pull the embedding model for vector indexing
 ollama pull nomic-embed-text
+```
 
-
-2. Clone the Repository & Create a Virtual Environment
+### 2. Clone the Repository & Create a Virtual Environment
 
 ⚠️ Windows Corporate Laptop Note: Avoid creating your virtual environment inside a real-time synced OneDrive folder (which can trigger file locks). Use a local directory such as C:\Developer\infra-runbook-assistant.
-
+```
 git clone https://github.com/<your-org>/infra-runbook-assistant.git
 cd infra-runbook-assistant
 
@@ -78,13 +76,13 @@ python -m venv venv
 
 # Activate on Linux / macOS / WSL2
 source venv/bin/activate
+```
 
-
-3. Install Python Dependencies
-
+### 3. Install Python Dependencies
+```
 pip install --upgrade pip
 pip install -r requirements.txt
-
+```
 
 📚 Step 1: Add Runbooks & Run Ingestion
 
