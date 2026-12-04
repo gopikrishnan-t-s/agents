@@ -1,23 +1,20 @@
-# --- Frontend & UI Framework ---
-streamlit>=1.35.0
-
-# --- Web Framework (for standalone HTML/CSS/JS stack) ---
-fastapi>=0.110.0
-uvicorn>=0.29.0
-requests>=2.31.0
-
-# --- Local LLM & Embeddings Engine ---
-ollama>=0.2.0
-
-# --- Vector Database & LangChain Community Integrations ---
-chromadb>=0.4.24
-langchain-community>=0.2.0
+# Core LLM & RAG Framework
+ollama>=0.3.0
 langchain-core>=0.2.0
+langchain-community>=0.2.0
 langchain-text-splitters>=0.2.0
 
-# --- Lexical Exact-Match Search ---
-rank-bm25>=0.2.2
+# Vector Database & Lexical Search (Hybrid RAG)
+chromadb>=0.5.0
+rank_bm25>=0.2.2
 
-# --- Document Parsers (.docx, .txt, .md) ---
+# Document Loaders (.docx, .md, .txt)
 python-docx>=1.1.0
 docx2txt>=0.8
+
+# Web Backends & UI Frameworks
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+streamlit>=1.36.0
+requests>=2.31.0
