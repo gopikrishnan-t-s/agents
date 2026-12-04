@@ -1,10 +1,4 @@
 # Troubleshooting MySQL Master-Slave Replication Desync
-
-## Metadata
-- **KB ID**: KB0010203
-- **Team**: Database
-- **Affected Service**: MySQL High-Availability Clusters (Production Database Layer)
-
 ## Symptoms
 - Prometheus alert: `mysql_slave_status_slave_io_running` or `mysql_slave_status_slave_sql_running` is OFF.
 - Application lag on read-only queries.
