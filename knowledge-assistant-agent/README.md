@@ -65,8 +65,8 @@ ollama pull nomic-embed-text
 
 ⚠️ **Windows Corporate Laptop Note**: Avoid creating your virtual environment inside a real-time synced OneDrive folder (which can trigger file locks). Use a local directory such as C:\Developer\infra-runbook-assistant.
 ```
-git clone https://github.com//gopikrishnan-t-s/agents/knowledge-assistant-agent.git
-cd infra-runbook-assistant
+git clone https://github.com/gopikrishnan-t-s/agents.git
+cd agents/knowledge-assistant-agent
 
 # Create virtual environment
 python -m venv venv
