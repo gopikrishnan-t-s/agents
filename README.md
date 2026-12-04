@@ -15,4 +15,4 @@ Each agent in this repository is designed as a self-contained project inside its
 ## 🗂️ Available & Upcoming Agents
 | Agent Folder | Agent Name | Focus Area & Capabilities | Tech Stack | Status |
 | ------------ | ---------- | ------------------------- | ---------- | ------ |
-| ./knowledge-assistant-agent | Infra Runbook Assistant | AI-powered SRE incident remediation and runbook lookup assistant. Parses multi-team .docx & .md runbooks (preserving headings, tables, and inline diagrams) to return step-by-step CLI fixes. | Python, Ollama (qwen2.5:3b, nomic-embed-text), ChromaDB, BM25, FastAPI, Streamlit | ✅ Active |
+| [./knowledge-assistant-agent](https://github.com/gopikrishnan-t-s/agents/knowledge-assistant-agent) | Infra Runbook Assistant | AI-powered runbook lookup assistant. Parses multi-team .docx & .md runbooks (preserving headings, tables, and inline diagrams) to return step-by-step CLI fixes. | Python, Ollama (qwen2.5:3b, nomic-embed-text), ChromaDB, BM25, FastAPI, Streamlit | ✅ Active |
