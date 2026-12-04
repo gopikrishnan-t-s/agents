@@ -65,7 +65,7 @@ ollama pull nomic-embed-text
 
 ⚠️ Windows Corporate Laptop Note: Avoid creating your virtual environment inside a real-time synced OneDrive folder (which can trigger file locks). Use a local directory such as C:\Developer\infra-runbook-assistant.
 ```
-git clone https://github.com/<your-org>/infra-runbook-assistant.git
+git clone https://github.com//gopikrishnan-t-s/agents/knowledge-assistant-agent.git
 cd infra-runbook-assistant
 
 # Create virtual environment
@@ -84,9 +84,9 @@ pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-📚 Step 1: Add Runbooks & Run Ingestion
+## 📚 Step 1: Add Runbooks & Run Ingestion
 
-Place your .docx, .md, or .txt runbooks inside the Knowledge/ folder, grouped by team subfolder (e.g., Knowledge/Database/MySQL_Runbook.docx, Knowledge/Kubernetes/Pod_Runbook.md).
+Place your `.docx`, `.md`, or `.txt` runbooks inside the Knowledge/ folder, grouped by team subfolder (e.g., Knowledge/Database/MySQL_Runbook.docx, Knowledge/Kubernetes/Pod_Runbook.md).
 
 Run the ingestion script to chunk documents, extract inline diagrams, build the ChromaDB vector store, and cache the BM25 index:
 
