@@ -2,22 +2,22 @@
 venv/
 .venv/
 env/
-ENV/
 
 # Python Bytecode & Cache
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
 
 # Local Vector Database & Pre-computed Search Caches
 chroma_db/
 bm25_cache.pkl
 ingestion_manifest.json
 
-# Extracted Runbook Images (keep folder structure via .gitkeep)
+# Extracted Runbook Images (ignored, except .gitkeep)
 assets/images/*
 !assets/images/.gitkeep
+
+# Allow GitHub documentation screenshots to be tracked!
+!docs/screenshots/*
 
 # Microsoft Word Temporary Lock Files
 ~$*.docx
